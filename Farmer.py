@@ -5,6 +5,6 @@ total_amount = quantity * price per litre
 
 print("Farmer name:", name)
 print("Quantity in litres:", quantity)
-print("Price per litre:", litre)
+print("Price per litre:", price)
 print("Total amount:", total_amount)
 
